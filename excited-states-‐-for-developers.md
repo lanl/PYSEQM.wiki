@@ -1,2 +1,2 @@
-New modules for CIS calculations are in 
+New modules for CIS calculations:   
 `seqm/seqm_functions/excited`
