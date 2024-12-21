@@ -22,7 +22,8 @@ created by Nikita Fedik
 `aux_routines.py` - auxiliary routine to get PYSEQM molecule object; should deprecated when excited states are fully integrated    
 
 ## 🟢 WORKING EXAMPLE
-`examples/CIS_Davidson/run_CIS_davidson.py` - CLI script to run Davidson for a single molecule (.xyz)
+`examples/CIS_Davidson/run_CIS_davidson.py` - CLI script to run Davidson for a single molecule (.xyz)    
+*there are few molecules in folder to be checked against nexmd and ORCA*
 
 ## 🟡 TODOs:
 - see `davidson_algorithm.py` for in-place to-do list    
